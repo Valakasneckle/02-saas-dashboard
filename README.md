@@ -1,5 +1,19 @@
 # MetricPilot — SaaS Dashboard
 
+**Autor:** [Bohdan Moskalenko](https://github.com/Valakasneckle) · Fullstack Developer (TypeScript, Next.js)
+
+## Opis po polsku
+
+Panel analityczny SaaS zbudowany w **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS**, **Recharts** i **Framer Motion**. Projekt pokazuje architekturę aplikacji produktowej: layout z sidebar/topbar, KPI, wykresy przychodów i wzrostu użytkowników, sekcje billing/settings oraz warstwę mock API z typowanymi danymi.
+
+**Co demonstruje:** komponenty wielokrotnego użytku, responsywny UI (desktop + mobile nav), zarządzanie stanem (Zustand, React Query), strukturę folderów pod skalowanie oraz dokumentację architektury w `architecture/` i `docs/`.
+
+**Stack:** Next.js · TypeScript · Tailwind · Recharts · Zustand · TanStack Query
+
+**Uruchomienie:** `pnpm install && pnpm dev` → http://localhost:3000/dashboard
+
+---
+
 A modern SaaS analytics dashboard built with Next.js, TypeScript, Tailwind CSS, Recharts, and Framer Motion.
 
 MetricPilot is a fictional SaaS analytics product for product and business teams that need to monitor revenue, users, product activity, billing usage, and operational metrics from one clean interface.
